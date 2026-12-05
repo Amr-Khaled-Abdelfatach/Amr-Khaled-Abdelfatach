@@ -84,6 +84,8 @@ Detail-oriented **Data Analyst** based in **Giza, Egypt**, passionate about tran
 
 ## 📜 Selected Certifications
 
+- **NTI** — Data Analysis Track
+- **NTI** — AI Ambassadors Program 
 - **Microsoft** — Data Analysis Training
 - **IBM & Coursera** — Machine Learning with Python
 - **Meta & Coursera** — Introduction to Databases
